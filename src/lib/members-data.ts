@@ -51,4 +51,9 @@ export const GREEK_LETTERS = [
   'Ψ',
   'Ω',
   'ΑΒ',
+  'ΑΓ',
+  'ΑΔ',
+  'ΑE',
+  'AZ',
+  'ΑΗ',
 ] as const

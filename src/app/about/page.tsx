@@ -58,10 +58,10 @@ export default function About() {
                     <div className="shape-blob nine absolute"></div>
                   </div>
                   <Image
-                    src="/images/members/Hollman_Teagan.jpg"
-                    alt="President's Headshot"
+                    src="/images/members/Lee_Joshua.jpg"
+                    alt="KTP President Joshua Lee"
                     width={800}
-                    height={1422}
+                    height={800}
                     className="relative z-10 h-auto w-3/4 max-w-xs rounded-full border-8 sm:max-w-sm md:max-w-md lg:max-w-lg"
                     style={{
                       borderLeftColor: '#d1fae5',
@@ -109,9 +109,9 @@ export default function About() {
                     <p>
                       With love,
                       <br />
-                      Teagan Hollman
+                      Joshua Lee
                       <br />
-                      President, 2026
+                      President, 2027
                     </p>
                   </div>
                 </div>

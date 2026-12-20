@@ -35,6 +35,7 @@ const pledgeClassMapping: Record<string, string> = {
   AD: 'ΑΔ',
   AE: 'ΑE',
   AZ: 'AZ',
+  AH: 'ΑΗ',
 }
 
 const hardcodedAlumni: AlumniGroup[] = [
@@ -455,74 +456,74 @@ const hardcodedAlumni: AlumniGroup[] = [
 /** E-Board + Directors shown on the Members page (not driven by CSV Category). */
 export const LEADERSHIP_MEMBERS: LeadershipMember[] = [
   {
-    name: 'Teagan Hollman',
-    imageUrl: '/images/members/Hollman_Teagan.jpg',
+    name: 'Joshua Lee',
+    imageUrl: '/images/members/Lee_Joshua.jpg',
     category: 'E-Board',
     role: 'President',
     description:
       'Oversees large scale changes in KTP and runs the Executive Board. Ensures that all KTP members have an enjoyable and impactful experience in the fraternity.',
   },
   {
-    name: 'Amaan Choudhury',
-    imageUrl: '/images/members/Choudhury_Amaan.jpg',
+    name: 'Lillian Cui',
+    imageUrl: '/images/members/Cui_Lillian.jpg',
     category: 'E-Board',
     role: 'VP of External Affairs',
     description:
       'Responsible for senior experience, feedback, and nationals. Keeps alumni up to date on the fraternity, and gives them opportunities to be a part of it.',
   },
   {
-    name: 'Atharva Gawde',
-    imageUrl: '/images/members/Gawde_Atharva.jpg',
+    name: 'Giselle Ritter',
+    imageUrl: '/images/members/Ritter_Giselle.jpg',
     category: 'E-Board',
     role: 'VP of Internal Operations',
     description:
       'Manages KTP membership data, reserves spaces for chapter and events, and runs all Diversity, Inclusion, and Equity efforts in KTP.',
   },
   {
-    name: 'Nicholas Govea',
-    imageUrl: '/images/members/Govea_Nick.jpg',
-    category: 'E-Board',
-    role: 'VP of Finance',
-    description: 'Budgets and plans various events, facilitates corporate sponsorships and fundraising.',
-  },
-  {
-    name: 'Ayan Nair',
-    imageUrl: '/images/members/Nair_Ayan.jpg',
+    name: 'Aditya Prabhakar',
+    imageUrl: '/images/members/Prabhakar_Aditya.jpg',
     category: 'E-Board',
     role: 'VP of Technical Development',
     description:
       'Oversees committees, plans technical workshops and hackathon, and supports members in their academic and professional careers.',
   },
   {
-    name: 'Shant Manoukian',
-    imageUrl: '/images/members/Manoukian_Shant.jpg',
+    name: 'Prabhath Inturi',
+    imageUrl: '/images/members/Inturi_Prabhath.jpg',
     category: 'E-Board',
-    role: 'VP of Marketing',
+    role: 'VP of Professional Development',
     description:
-      "Establishes consistent branding, develops marketing strategies, and is responsible for promoting KTP on campus.",
+      'Responsible for facilitating educational workshops, providing resources, and giving guidance to help members achieve their professional career goals.',
   },
   {
-    name: 'Hannah Black',
-    imageUrl: '/images/members/Black_Hannah.jpg',
+    name: 'Mariam Mandwee',
+    imageUrl: '/images/members/Mandwee_Mariam.jpg',
     category: 'E-Board',
     role: 'VP of Membership',
     description:
       'Focuses on supporting new members socially and professionally to successfully integrate them as brothers within KTP.',
   },
   {
-    name: 'Lalin Ozcan',
-    imageUrl: '/images/members/Ozcan_Lalin.jpg',
+    name: 'Akhi Kanmanthreddy',
+    imageUrl: '/images/members/Kanmanthreddy_Akhilesh.jpg',
     category: 'E-Board',
-    role: 'VP of Engagement',
+    role: 'VP of Social Engagement',
     description: 'Plans a variety of brotherhood events to engage active members.',
   },
   {
-    name: 'Sydney Abam',
-    imageUrl: '/images/members/Abam_Sydney.jpg',
+    name: 'Kyle Fu',
+    imageUrl: '/images/members/Fu_Kyle.jpg',
     category: 'E-Board',
-    role: 'VP of Professional Development',
+    role: 'VP of Finance',
+    description: 'Budgets and plans various events, facilitates corporate sponsorships and fundraising.',
+  },
+  {
+    name: 'Hannah Thibideau',
+    imageUrl: '/images/members/Thibideau_Hannah.jpg',
+    category: 'E-Board',
+    role: 'VP of Marketing',
     description:
-      'Responsible for facilitating educational workshops, providing resources, and giving guidance to help members achieve their professional career goals.',
+      "Establishes consistent branding, develops marketing strategies, and is responsible for promoting KTP on campus.",
   },
   { name: 'Sanaa Mulay', imageUrl: '/images/members/Mulay_Sanaa.jpg', category: 'Directors', role: 'Co-Directors of Community Service & Philanthropy', description: 'Plans community service events to support philanthropic efforts.' },
   { name: 'Kinzie Bridges', imageUrl: '/images/members/Bridges_Kinzie.jpg', category: 'Directors', role: 'Co-Directors of Community Service & Philanthropy', description: 'Plans community service events to support philanthropic efforts.' },

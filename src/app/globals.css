@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import "tailwindcss" source("../");
 
 :root {
   --background: #ffffff;
@@ -1355,7 +1355,8 @@ input[type="datetime-local"].datetime-empty::-webkit-datetime-edit-ampm-field {
 
 
 /* Transition for active member images */
-.active-member img {
+.active-member img,
+.active-member span.blue-shadow {
   transition: transform 0.3s ease, filter 0.3s ease;
 }
 
@@ -1373,7 +1374,7 @@ img.blue-shadow {
   opacity: 1;
 }
 
-.active-member:hover img {
+.active-member:hover .linkedin-logo-container img {
   transform: translateY(-10px);
   filter: brightness(0.6);
 }
@@ -1797,13 +1798,13 @@ button:hover .close-icon path {
 }
 
 /* FINAL OVERRIDE - Blue shadow for active members */
-.active-member img.blue-shadow {
+.active-member .blue-shadow {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
   transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease !important;
 }
 
 /* Blue shadow on hover with transform */
-.active-member:hover img.blue-shadow {
+.active-member:hover .blue-shadow {
   transform: translateY(-10px) !important;
   filter: brightness(0.6) drop-shadow(0 4px 10px rgba(132, 177, 222, 0.9)) !important;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
